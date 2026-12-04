@@ -1,36 +1,38 @@
-# Привет, я Роман Никонов
+# Роман Никонов · Tapochochek
 
 <img align="right" width="180" height="180" alt="Роман Никонов с ноутбуком" src="https://github.com/user-attachments/assets/1274a27e-f4a5-4025-ae61-6a07463fb757">
 
-Разрабатываю приложения на C# и Unity, делаю веб-проекты и пишу консольные утилиты на Rust. Учусь на программной инженерии в ОГУ.
+**Разработчик · C# / Unity · веб · Rust**
 
+Делаю VR-игры, веб-приложения и консольные инструменты. Учусь на программной инженерии в ОГУ.
 
-
+♟ Играю в шахматы, а для Telegram сделал [Chessly](https://github.com/Tapochochek/Chessly).
 
 <br clear="all">
 
+## Проекты
 
-## Избранные проекты
-
-
-
-
-| Проект | Что внутри |
-| --- | --- |
-| [Симулятор профессий](https://github.com/Tapochochek/Carier_simulator-VR-) | VR-игра для профориентации школьников на Unity и C#. Разрабатывал по заказу Министерства труда Оренбургской области. |
-| [Chessly](https://github.com/Tapochochek/Chessly) | Шахматный мини-апп для Telegram на TypeScript. |
-| [Job Search Helper](https://github.com/Tapochochek/job-search-helper) | Помощник для hh.ru на Python. Фильтрует вакансии, сопоставляет их с резюме и готовит черновики откликов. Есть веб-интерфейс и управление через Telegram. |
-| [Log Analyzer](https://github.com/Tapochochek/log_analayzer) | Консольная утилита на Rust для чтения логов, фильтрации по уровню и вывода статистики. |
-
-
-
+<table>
+<tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/Tapochochek/Carier_simulator-VR-">Симулятор профессий</a></strong><br><sub>C# · Unity · VR</sub><br><br>VR-игра, в которой школьники пробуют разные профессии. Проект для Министерства труда Оренбургской области.</td>
+<td width="50%" valign="top"><strong><a href="https://github.com/Tapochochek/Chessly">Chessly</a></strong><br><sub>TypeScript · Telegram Mini Apps</sub><br><br>Шахматный мини-апп, который открывается прямо в Telegram.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/Tapochochek/job-search-helper">Job Search Helper</a></strong><br><sub>Python · Ollama · Telegram</sub><br><br>Подбирает вакансии на hh.ru по резюме и готовит черновики откликов. Есть веб-интерфейс и управление через Telegram.</td>
+<td width="50%" valign="top"><strong><a href="https://github.com/Tapochochek/log_analayzer">Log Analyzer</a></strong><br><sub>Rust · CLI</sub><br><br>Читает логи, фильтрует записи по уровню и выводит статистику в терминал.</td>
+</tr>
+</table>
 
 ## Опыт
 
+**1-е место на региональном и 2-е на итоговом этапе чемпионата по VR/AR** · **3-е место с командой на «ОренКоде-2025»**
 
-
+<details>
+<summary>Подробнее об опыте работы и командных проектах</summary>
 
 - **Командная разработка.** Писал бэкенд на C# и собирал компоненты приложения в Docker. С командой заняли 3-е место на «ОренКоде-2025».
 - **Unity и VR.** В 2026 году занял 1-е место на региональном этапе и 2-е место на итоговом этапе чемпионата по разработке VR/AR.
 - **Преподавание.** В IT-Cube вёл занятия по Unity и Blender.
 - **Поддержка и доработка 1С.** В «Прайм Партнер» разбирал ошибки и дорабатывал конфигурации.
+
+</details>
